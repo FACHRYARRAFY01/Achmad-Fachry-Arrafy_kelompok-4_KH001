@@ -183,7 +183,7 @@ class _FormKehadiranPageState extends State<FormKehadiranPage> {
               ),
               const SizedBox(height: 16),
               DropdownButtonFormField<String>(
-                value: _keteranganKehadiran,
+                initialValue: _keteranganKehadiran,
                 decoration: const InputDecoration(
                   labelText: 'Keterangan Kehadiran',
                   prefixIcon: Icon(Icons.check_circle_outline),
