@@ -1367,7 +1367,7 @@ class _ApiTesterScreenState extends State<ApiTesterScreen> {
             const SizedBox(height: 8),
 
             DropdownButtonFormField<String>(
-              value: selectedResource,
+              initialValue: selectedResource,
               decoration: const InputDecoration(
                 border: OutlineInputBorder(),
                 prefixIcon: Icon(Icons.storage),
@@ -1393,7 +1393,7 @@ class _ApiTesterScreenState extends State<ApiTesterScreen> {
             const SizedBox(height: 8),
 
             DropdownButtonFormField<String>(
-              value: selectedMethod,
+              initialValue: selectedMethod,
               decoration: const InputDecoration(
                 border: OutlineInputBorder(),
                 prefixIcon: Icon(Icons.api),
@@ -1534,7 +1534,7 @@ class _ApiTesterScreenState extends State<ApiTesterScreen> {
               width: double.infinity,
               padding: const EdgeInsets.all(14),
               decoration: BoxDecoration(
-                color: Colors.blue.withOpacity(0.08),
+                color: Colors.blue.withValues(alpha: 0.08),
                 borderRadius: BorderRadius.circular(12),
               ),
               child: Row(
@@ -1603,8 +1603,8 @@ class _ApiTesterScreenState extends State<ApiTesterScreen> {
                 padding: const EdgeInsets.all(16),
                 decoration: BoxDecoration(
                   color: errorMessage != null
-                      ? Colors.red.withOpacity(0.08)
-                      : Colors.green.withOpacity(0.08),
+                      ? Colors.red.withValues(alpha: 0.08)
+                      : Colors.green.withValues(alpha: 0.08),
                   borderRadius: BorderRadius.circular(12),
                   border: Border.all(
                     color: errorMessage != null
